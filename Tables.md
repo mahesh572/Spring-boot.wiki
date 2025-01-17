@@ -1,3 +1,24 @@
+CREATE TABLE `user` (
+  `address_id` int DEFAULT NULL,
+  `dob` date DEFAULT NULL,
+  `id` int NOT NULL,
+  `telephone` varchar(255) DEFAULT NULL,
+  `created_at` datetime(6) DEFAULT NULL,
+  `modified_at` datetime(6) DEFAULT NULL,
+  `email_address` varchar(255) DEFAULT NULL,
+  `firstname` varchar(255) DEFAULT NULL,
+  `lastname` varchar(255) DEFAULT NULL,
+  `password` varchar(255) DEFAULT NULL,
+  `username` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+   
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+SELECT * FROM spring.product;
+
+
+
+
+
 CREATE TABLE `spring`.`product` (
   `id` INT NOT NULL,
   `name` VARCHAR(255) NULL,
